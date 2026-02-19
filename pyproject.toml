@@ -9,5 +9,6 @@ dependencies = [
     "jac-client==0.2.19",
     "jac-scale==0.1.10",
     "jaclang==0.10.3",
+    "python-dotenv>=1.2.1",
     "watchdog>=6.0.0",
 ]

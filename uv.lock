@@ -1913,6 +1913,7 @@ dependencies = [
     { name = "jac-client" },
     { name = "jac-scale" },
     { name = "jaclang" },
+    { name = "python-dotenv" },
     { name = "watchdog" },
 ]
 
@@ -1922,6 +1923,7 @@ requires-dist = [
     { name = "jac-client", specifier = "==0.2.19" },
     { name = "jac-scale", specifier = "==0.1.10" },
     { name = "jaclang", specifier = "==0.10.3" },
+    { name = "python-dotenv", specifier = ">=1.2.1" },
     { name = "watchdog", specifier = ">=6.0.0" },
 ]
 
