@@ -1,0 +1,13 @@
+[project]
+name = "todo-app"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "byllm==0.4.21",
+    "jac-client==0.2.19",
+    "jac-scale==0.1.10",
+    "jaclang==0.10.3",
+    "watchdog>=6.0.0",
+]
